@@ -1,0 +1,5 @@
+:root{--bg:#FAF5EC;--ink:#3A3340;--sub:#7A7180;--coral:#E58F85;--sky:#9CC5D6;--butter:#EBD08A;--sage:#A9C8A5;--card:#FFFFFF;--line:#E6DCCB}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Meiryo",sans-serif;line-height:1.7}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
